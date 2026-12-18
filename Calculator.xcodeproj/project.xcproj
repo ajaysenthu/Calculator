@@ -22,6 +22,7 @@
           "target": "Calculator",
           "exclusions": [
             "Info.plist",
+            "SwiftUICalculator/Untitled.swift",
           ],
         },
       ],

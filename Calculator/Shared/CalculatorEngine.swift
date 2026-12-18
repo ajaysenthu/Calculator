@@ -41,7 +41,6 @@ final class CalculatorEngine {
     func inputDigit(_ digit: Int) {
         guard (0...9).contains(digit) else { return }
 
-        // Recover from an error when the user starts entering a new number.
         if errorMessage != nil {
             clear()
         }
@@ -52,6 +51,8 @@ final class CalculatorEngine {
 
             displayValue = String(digit)
             isEnteringNewNumber = false
+        } else if displayValue == "0" {
+            displayValue = String(digit)
         } else {
             displayValue += String(digit)
         }

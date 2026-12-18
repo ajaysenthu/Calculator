@@ -6,6 +6,7 @@
 //
 
 import UIKit
+import SwiftUI
 
 class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 
@@ -23,9 +24,15 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 
         let window = UIWindow(windowScene: windowScene)
 
-        let calculatorVC = CalculatorViewController()
+//        let calculatorVC = CalculatorViewController()
+//
+//        window.rootViewController = calculatorVC
+        
+        let hostingController = UIHostingController(
+            rootView: CalculatorScreen()
+        )
 
-        window.rootViewController = calculatorVC
+        window.rootViewController = hostingController
         window.makeKeyAndVisible()
 
         self.window = window
